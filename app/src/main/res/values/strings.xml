@@ -1,3 +1,17 @@
 <resources>
-    <string name="app_name">My Application</string>
+    <string name="app_name">Premium App</string>
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Sign in to continue</string>
+    <string name="prompt_email">Email</string>
+    <string name="prompt_password">Password</string>
+    <string name="action_sign_in">Sign In</string>
+    <string name="error_invalid_credentials">Invalid email or password. Try admin/password.</string>
+
+    <string name="dashboard_title">Dashboard</string>
+    <string name="stat_users">Active Users\n1,254</string>
+    <string name="stat_revenue">Monthly Revenue\n$45,231</string>
+    <string name="stat_tasks">Pending Tasks\n12</string>
+    <string name="action_view_listings">View Directory Listings</string>
+
+    <string name="listings_title">Directory</string>
 </resources>

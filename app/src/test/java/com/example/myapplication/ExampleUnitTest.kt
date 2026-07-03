@@ -1,17 +1,29 @@
 package com.example.myapplication
 
 import org.junit.Test
-
 import org.junit.Assert.*
+import androidx.arch.core.executor.testing.InstantTaskExecutorRule
+import org.junit.Rule
 
-/**
- * Example local unit test, which will execute on the development machine (host).
- *
- * See [testing documentation](http://d.android.com/tools/testing).
- */
 class ExampleUnitTest {
+
+    @get:Rule
+    val rule = InstantTaskExecutorRule()
+
     @Test
-    fun addition_isCorrect() {
-        assertEquals(4, 2 + 2)
+    fun repository_returnsMockData() {
+        val repository = Repository()
+        val data = repository.fetchData()
+        assertTrue(data.isNotEmpty())
+        assertEquals(5, data.size)
+    }
+
+    @Test
+    fun mainViewModel_loadsData() {
+        val viewModel = MainViewModel()
+        viewModel.data.observeForever { }
+        val data = viewModel.data.value
+        assertNotNull(data)
+        assertTrue(data!!.isNotEmpty())
     }
 }

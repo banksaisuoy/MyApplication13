@@ -7,4 +7,9 @@
     <color name="teal_700">#FF018786</color>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <color name="gradient_start">#667EEA</color>
+    <color name="gradient_center">#764BA2</color>
+    <color name="gradient_end">#43187D</color>
+    <color name="glass_white">#4DFFFFFF</color>
 </resources>

@@ -1,3 +1,7 @@
 <resources>
     <string name="app_name">My Application</string>
+    <string name="name_hint">Enter your name</string>
+    <string name="greet_button">Greet</string>
+    <string name="hello_template">Hello, %s!</string>
+    <string name="hello_empty">Hello, World!</string>
 </resources>

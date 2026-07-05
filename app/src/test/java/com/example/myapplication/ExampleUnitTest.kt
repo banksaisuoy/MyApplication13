@@ -1,17 +1,32 @@
 package com.example.myapplication
 
+import android.os.Build
+import android.widget.TextView
+import androidx.test.ext.junit.rules.ActivityScenarioRule
+import androidx.test.ext.junit.runners.AndroidJUnit4
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNotNull
+import org.junit.Rule
 import org.junit.Test
+import org.junit.runner.RunWith
+import org.robolectric.annotation.Config
 
-import org.junit.Assert.*
-
-/**
- * Example local unit test, which will execute on the development machine (host).
- *
- * See [testing documentation](http://d.android.com/tools/testing).
- */
+@RunWith(AndroidJUnit4::class)
+@Config(sdk = [Build.VERSION_CODES.O_MR1])
 class ExampleUnitTest {
+
+    @get:Rule
+    val activityRule = ActivityScenarioRule(MainActivity::class.java)
+
     @Test
-    fun addition_isCorrect() {
-        assertEquals(4, 2 + 2)
+    fun mainActivity_launchesAndDisplaysHelloWorld() {
+        activityRule.scenario.onActivity { activity ->
+            assertNotNull("MainActivity should not be null", activity)
+
+            val textView = activity.findViewById<TextView>(R.id.textView)
+            assertNotNull("TextView should exist in the layout", textView)
+
+            assertEquals("Hello World!", textView.text.toString())
+        }
     }
 }

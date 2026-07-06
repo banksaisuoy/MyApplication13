@@ -1,3 +1,6 @@
 <resources>
     <string name="app_name">My Application</string>
+    <string name="refresh">Refresh</string>
+    <string name="user_avatar">User Avatar</string>
+    <string name="no_users">No users found.</string>
 </resources>

@@ -1,3 +1,5 @@
 <resources>
     <string name="app_name">My Application</string>
+    <string name="settings_title">Preferences</string>
+    <string name="dark_mode_toggle_label">Enable Dark Mode</string>
 </resources>
